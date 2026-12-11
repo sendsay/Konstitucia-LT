@@ -1,0 +1,1055 @@
+{
+  "version": "2026.3",
+  "source": "Saunuole-Konstitucija-Guide-RU (LR Konstitucija 2026)",
+  "categories": {
+    "marker_words": "Слова-маркеры и ограничители",
+    "authorities": "Органы власти и должности",
+    "numbers_and_terms": "Цифры, сроки и кворумы"
+  },
+  "terms": [
+    {
+      "id": "mw_001",
+      "category": "marker_words",
+      "article": "2 str.",
+      "termLt": "priklauso",
+      "translation": "принадлежит",
+      "contextLt": "Lietuvos valstybę kuria Tauta. Suverenitetas priklauso Tautai.",
+      "contextRu": "Литовское государство созидается Народом. Суверенитет принадлежит Народу."
+    },
+    {
+      "id": "mw_002",
+      "category": "marker_words",
+      "article": "3 str.",
+      "termLt": "niekas negali",
+      "translation": "никто не может",
+      "contextLt": "Niekas negali varžyti ar riboti Tautos suvereniteto, savintis visai Tautai priklausančių suverenių galių.",
+      "contextRu": "Никто не может ущемлять или ограничивать суверенитет Народа, присваивать суверенную волю, принадлежащую всему Народу."
+    },
+    {
+      "id": "mw_003",
+      "category": "marker_words",
+      "article": "7 str.",
+      "termLt": "galioja tik",
+      "translation": "действуют только / действительны только",
+      "contextLt": "Negalioja joks įstatymas ar kitas aktas priešingas Konstitucijai. Galioja tik paskelbti įstatymai.",
+      "contextRu": "Недействительным является любой закон или иной акт, противоречащий Конституции. Действительны только обнародованные законы."
+    },
+    {
+      "id": "mw_004",
+      "category": "marker_words",
+      "article": "9 str.",
+      "termLt": "ne mažiau kaip",
+      "translation": "не менее чем",
+      "contextLt": "Referendumas taip pat skelbiamas, jeigu jo reikalauja ne mažiau kaip 300 tūkstančių piliečių, turinčių rinkimų teisę.",
+      "contextRu": "Референдум объявляется также в случае, если этого требует не менее 300 тысяч граждан, имеющих избирательное право."
+    },
+    {
+      "id": "mw_005",
+      "category": "marker_words",
+      "article": "12 str.",
+      "termLt": "išskyrus",
+      "translation": "за исключением / кроме",
+      "contextLt": "Išskyrus įstatymo numatytus atskirus atvejus, niekas negali būti kartu Lietuvos Respublikos ir kitos valstybės pilietis.",
+      "contextRu": "За исключением установленных законом отдельных случаев, никто не может быть одновременно гражданином Литовской Республики и другого государства."
+    },
+    {
+      "id": "mw_006",
+      "category": "marker_words",
+      "article": "13 str.",
+      "termLt": "draudžiama išduoti",
+      "translation": "запрещается выдавать",
+      "contextLt": "Draudžiama išduoti Lietuvos Respublikos pilietį kitai valstybei, jeigu Lietuvos Respublikos tarptautinė sutartis nenustato kitaip.",
+      "contextRu": "Запрещается выдавать гражданина Литовской Республики другому государству, если международным договором Литовской Республики не установлено иное."
+    },
+    {
+      "id": "mw_007",
+      "category": "marker_words",
+      "article": "20 str.",
+      "termLt": "neliečiama / neliečiamas",
+      "translation": "неприкосновенна / неприкосновенен",
+      "contextLt": "Žmogaus laisvė neliečiama. Niekas negali būti savavališkai sulaikytas arba laikomas suimtas.",
+      "contextRu": "Свобода человека неприкосновенна. Никто не может быть подвергнут произвольному задержанию или содержанию под стражей."
+    },
+    {
+      "id": "mw_008",
+      "category": "marker_words",
+      "article": "22 str.",
+      "termLt": "tik motyvuotu teismo sprendimu",
+      "translation": "только на основании мотивированного решения суда",
+      "contextLt": "Informacija apie privatų asmens gyvenimą gali būti renkama tik motyvuotu teismo sprendimu ir tik pagal įstatymą.",
+      "contextRu": "Информация о частной жизни лица может собираться только на основании мотивированного решения суда и только в соответствии с законом."
+    },
+    {
+      "id": "mw_009",
+      "category": "marker_words",
+      "article": "31 str.",
+      "termLt": "laikomas nekaltu",
+      "translation": "считается невиновным",
+      "contextLt": "Asmuo laikomas nekaltu, kol jo kaltumas neįrodytas įstatymo nustatyta tvarka ir pripažintas įsiteisėjusiu teismo nuosprendžiu.",
+      "contextRu": "Лицо считается невиновным до тех пор, пока его виновность не доказана в установленном законом порядке и не признана вступившим в законную силу приговором суда."
+    },
+    {
+      "id": "mw_010",
+      "category": "marker_words",
+      "article": "34 str.",
+      "termLt": "pripažinti neveiksniais",
+      "translation": "признанные недееспособными",
+      "contextLt": "Rinkimuose nedalyvauja piliečiai, kurie teismo pripažinti neveiksniais.",
+      "contextRu": "В выборах не участвуют граждане, признанные судом недееспособными."
+    },
+    {
+      "id": "mw_011",
+      "category": "marker_words",
+      "article": "58 str.",
+      "termLt": "du kartus iš eilės",
+      "translation": "два раза подряд",
+      "contextLt": "Pirmalaikius Seimo rinkimus gali paskelbti ir Respublikos Prezidentas: jeigu Seimas ... per 60 dienų du kartus iš eilės nepritarė Vyriausybės programai.",
+      "contextRu": "Досрочные выборы Сейма могут быть назначены и Президентом Республики: если Сеймом ... в течение 60 дней два раза подряд не была одобрена программа Правительства."
+    },
+    {
+      "id": "mw_012",
+      "category": "marker_words",
+      "article": "58 str.",
+      "termLt": "ne vėliau kaip",
+      "translation": "не позднее чем",
+      "contextLt": "Naujo Seimo rinkimai turi būti surengti ne vėliau kaip per 3 mėnesius nuo sprendimo dėl pirmalaikių rinkimų priėmimo.",
+      "contextRu": "Выборы нового Сейма должны быть проведены не позднее чем в течение 3 месяцев после принятия решения о назначении досрочных выборов."
+    },
+    {
+      "id": "mw_013",
+      "category": "marker_words",
+      "article": "60 str.",
+      "termLt": "nesuderinamos",
+      "translation": "несовместимы",
+      "contextLt": "Seimo nario pareigos, išskyrus jo pareigas Seime, nesuderinamos su jokiomis kitomis pareigomis valstybinėse įstaigose ir organizacijose.",
+      "contextRu": "Обязанности члена Сейма, за исключением его обязанностей в Сейме, несовместимы ни с какими другими должностями в государственных учреждениях и организациях."
+    },
+    {
+      "id": "mw_014",
+      "category": "marker_words",
+      "article": "74 str.",
+      "termLt": "apkaltos proceso tvarka",
+      "translation": "в порядке процесса импичмента",
+      "contextLt": "Seimas 3/5 visų narių balsų dauguma gali pašalinti iš užimamų pareigų ar panaikinti Seimo nario mandatą. Tai atliekama apkaltos proceso tvarka.",
+      "contextRu": "Сейм большинством 3/5 голосов от общего числа членов Сейма может отрешить от занимаемой должности или лишить мандата члена Сейма. Это осуществляется в порядке процесса импичмента."
+    },
+    {
+      "id": "mw_015",
+      "category": "marker_words",
+      "article": "78 str.",
+      "termLt": "ne daugiau kaip ... iš eilės",
+      "translation": "не более чем ... подряд",
+      "contextLt": "Tas pats asmuo Respublikos Prezidentu gali būti renkamas ne daugiau kaip du kartus iš eilės.",
+      "contextRu": "Одно и то же лицо Президентом Республики может избираться не более двух раз подряд."
+    },
+    {
+      "id": "mw_016",
+      "category": "marker_words",
+      "article": "107 str.",
+      "termLt": "galutiniai ir neskundžiami",
+      "translation": "окончательные и обжалованию не подлежат",
+      "contextLt": "Konstitucinio Teismo sprendimai klausimais, kuriuos Konstitucija priskiria jo kompetencijai, yra galutiniai ir neskundžiami.",
+      "contextRu": "Решения Конституционного Суда по вопросам, отнесенным Конституцией к его компетенции, являются окончательными и обжалованию не подлежат."
+    },
+    {
+      "id": "mw_017",
+      "category": "marker_words",
+      "article": "148 str.",
+      "termLt": "ne anksčiau kaip",
+      "translation": "не ранее чем",
+      "contextLt": "Nepriimta Konstitucijos pataisa Seimui iš naujo svarstyti gali būti teikiama ne anksčiau kaip po metų.",
+      "contextRu": "Непринятая конституционная поправка может быть внесена на новое рассмотрение Сейма не ранее чем через год."
+    },
+    {
+      "id": "auth_001",
+      "category": "authorities",
+      "article": "2 str.",
+      "termLt": "Tauta",
+      "translation": "Народ",
+      "contextLt": "Lietuvos valstybę kuria Tauta. Suverenitetas priklauso Tautai.",
+      "contextRu": "Литовское государство созидается Народом. Суверенитет принадлежит Народу."
+    },
+    {
+      "id": "auth_002",
+      "category": "authorities",
+      "article": "5 str.",
+      "termLt": "Seimas, Respublikos Prezidentas, Vyriausybė, Teismas",
+      "translation": "Сейм, Президент Республики, Правительство, Суд",
+      "contextLt": "Valstybės valdžią Lietuvoje vykdo Seimas, Respublikos Prezidentas ir Vyriausybė, Teismas.",
+      "contextRu": "Государственная власть в Литве осуществляется Сеймом, Президентом Республики и Правительством, Судом."
+    },
+    {
+      "id": "auth_003",
+      "category": "authorities",
+      "article": "64 str.",
+      "termLt": "Seimo Pirmininkas",
+      "translation": "Председатель Сейма",
+      "contextLt": "Neeilines sesijas šaukia Seimo Pirmininkas ne mažiau kaip trečdalio visų Seimo narių siūlymu.",
+      "contextRu": "Внеочередные сессии созываются Председателем Сейма по предложению не менее трети от общего числа членов Сейма."
+    },
+    {
+      "id": "auth_004",
+      "category": "authorities",
+      "article": "67 str.",
+      "termLt": "Vyriausioji rinkimų komisija",
+      "translation": "Главная избирательная комиссия",
+      "contextLt": "Seimas: 13) sudaro Vyriausiąją rinkimų komisiją ir keičia jos sudėtį.",
+      "contextRu": "Сейм: 13) образует Главную избирательную комиссию и вносит изменения в ее состав."
+    },
+    {
+      "id": "auth_005",
+      "category": "authorities",
+      "article": "73 str.",
+      "termLt": "Seimo kontrolieriai",
+      "translation": "Контролёры Сейма",
+      "contextLt": "Piliečių skundus dėl valstybės ir savivaldybių pareigūnų (išskyrus teisėjus) piktnaudžiavimo ar biurokratizmo tiria Seimo kontrolieriai.",
+      "contextRu": "Жалобы граждан относительно злоупотреблений или бюрократизма со стороны государственных должностных лиц (за исключением судей) и должностных лиц самоуправлений рассматриваются контролерами Сейма."
+    },
+    {
+      "id": "auth_006",
+      "category": "authorities",
+      "article": "77 str.",
+      "termLt": "Respublikos Prezidentas (valstybės vadovas)",
+      "translation": "Президент Республики (глава государства)",
+      "contextLt": "Respublikos Prezidentas yra valstybės vadovas. Jis atstovauja Lietuvos valstybei ir daro visa, kas jam pavesta Konstitucijos ir įstatymų.",
+      "contextRu": "Президент Республики является главой государства. Он представляет Литовское государство и выполняет все, что вменяется ему в обязанность Конституцией и законами."
+    },
+    {
+      "id": "auth_007",
+      "category": "authorities",
+      "article": "91 str.",
+      "termLt": "Ministras Pirmininkas ir ministrai",
+      "translation": "Премьер-министр и министры (состав Правительства)",
+      "contextLt": "Lietuvos Respublikos Vyriausybę sudaro Ministras Pirmininkas ir ministrai.",
+      "contextRu": "Правительство Литовской Республики состоит из Премьер-министров и министров."
+    },
+    {
+      "id": "auth_008",
+      "category": "authorities",
+      "article": "102 str.",
+      "termLt": "Konstitucinis Teismas",
+      "translation": "Конституционный Суд",
+      "contextLt": "Konstitucinis Teismas sprendžia, ar įstatymai ir kiti Seimo aktai neprieštarauja Konstitucijai, o Respublikos Prezidento ir Vyriausybės aktai - neprieštarauja Konstitucijai arba įstatymams.",
+      "contextRu": "Конституционный Суд принимает решение о соответствии законов и других актов Сейма Конституции, а актов Президента Республики и Правительства Конституции или законам."
+    },
+    {
+      "id": "auth_009",
+      "category": "authorities",
+      "article": "111 str.",
+      "termLt": "Aukščiausiasis Teismas, Apeliacinis teismas, apygardų ir apylinkių teismai",
+      "translation": "Верховный Суд, Апелляционный суд, окружные и участковые суды",
+      "contextLt": "Lietuvos Respublikos teismai yra Lietuvos Aukščiausiasis Teismas, Lietuvos apeliacinis teismas, apygardų ir apylinkių teismai.",
+      "contextRu": "Суды в Литовской Республике - это Верховный Суд Литвы, Апелляционный суд Литвы, окружные и участковые суды."
+    },
+    {
+      "id": "auth_010",
+      "category": "authorities",
+      "article": "118 str.",
+      "termLt": "Generalinis prokuroras",
+      "translation": "Генеральный прокурор",
+      "contextLt": "Generalinį prokurorą skiria ir atleidžia Respublikos Prezidentas Seimo pritarimu.",
+      "contextRu": "Генеральный прокурор назначается и освобождается Президентом Республики с одобрения Сейма."
+    },
+    {
+      "id": "auth_011",
+      "category": "authorities",
+      "article": "119 str.",
+      "termLt": "Savivaldybių tarybos ir savivaldybių merai",
+      "translation": "Советы самоуправлений и мэры самоуправлений",
+      "contextLt": "Savivaldos teisė laiduojama įstatymo numatytiems valstybės teritorijos administraciniams vienetams. Ji įgyvendinama per savivaldybių tarybas ir savivaldybių merus.",
+      "contextRu": "Право на самоуправление гарантируется государственным территориально-административным единицам, предусмотренным законом. Оно осуществляется через советы самоуправлений и мэров самоуправлений."
+    },
+    {
+      "id": "auth_012",
+      "category": "authorities",
+      "article": "125 str.",
+      "termLt": "Lietuvos bankas",
+      "translation": "Банк Литвы (центральный банк)",
+      "contextLt": "Lietuvos Respublikoje centrinis bankas yra Lietuvos bankas, kuris nuosavybės teise priklauso Lietuvos valstybei.",
+      "contextRu": "Центральным банком в Литовской Республике является Банк Литвы, который на праве собственности принадлежит Литовскому государству."
+    },
+    {
+      "id": "auth_013",
+      "category": "authorities",
+      "article": "133 str.",
+      "termLt": "Valstybės kontrolė / Valstybės kontrolierius",
+      "translation": "Государственный контроль / Государственный контролёр",
+      "contextLt": "Valstybės kontrolei vadovauja valstybės kontrolierius, kurį penkeriems metams Respublikos Prezidento teikimu skiria Seimas.",
+      "contextRu": "Руководство государственным контролем осуществляет государственный контролер, который сроком на пять лет по представлению Президента Республики назначается Сеймом."
+    },
+    {
+      "id": "auth_014",
+      "category": "authorities",
+      "article": "140 str.",
+      "termLt": "Valstybės gynimo taryba",
+      "translation": "Государственный совет обороны",
+      "contextLt": "Svarbiausius valstybės gynybos klausimus svarsto ir koordinuoja Valstybės gynimo taryba, į kurią įeina Respublikos Prezidentas, Ministras Pirmininkas, Seimo Pirmininkas, krašto apsaugos ministras ir kariuomenės vadas.",
+      "contextRu": "Важнейшие вопросы обороны государства рассматриваются и координируются Государственным советом обороны, в состав которого входят Президент Республики, Премьер-министр, Председатель Сейма, министр охраны края и командующий войсками."
+    },
+    {
+      "id": "num_001",
+      "category": "numbers_and_terms",
+      "article": "9 str.",
+      "termLt": "300 tūkstančių piliečių",
+      "translation": "300 тысяч граждан (инициатива референдума)",
+      "contextLt": "Referendumas taip pat skelbiamas, jeigu jo reikalauja ne mažiau kaip 300 tūkstančių piliečių, turinčių rinkimų teisę.",
+      "contextRu": "Референдум объявляется также в случае, если этого требует не менее 300 тысяч граждан, имеющих избирательное право."
+    },
+    {
+      "id": "num_002",
+      "category": "numbers_and_terms",
+      "article": "10 str.",
+      "termLt": "4/5 visų Seimo narių",
+      "translation": "4/5 от общего числа членов Сейма (изменение границ)",
+      "contextLt": "Valstybės sienos gali būti keičiamos tik Lietuvos Respublikos tarptautine sutartimi, kai ją ratifikuoja 4/5 visų Seimo narių.",
+      "contextRu": "Государственные границы могут быть изменены только в соответствии с международным договором Литовской Республики после его ратификации 4/5 от общего числа членов Сейма."
+    },
+    {
+      "id": "num_003",
+      "category": "numbers_and_terms",
+      "article": "20 str.",
+      "termLt": "per 48 valandas",
+      "translation": "в течение 48 часов (доставка задержанного в суд)",
+      "contextLt": "Nusikaltimo vietoje sulaikytas asmuo per 48 valandas turi būti pristatytas į teismą, kur sulaikytajam dalyvaujant sprendžiamas sulaikymo pagrįstumas.",
+      "contextRu": "Задержанное на месте преступления лицо в течение 48 часов должно быть доставлено в суд, где в присутствии задержанного решается вопрос об обоснованности задержания."
+    },
+    {
+      "id": "num_004",
+      "category": "numbers_and_terms",
+      "article": "34 str.",
+      "termLt": "sukakę 18 metų",
+      "translation": "исполнилось 18 лет (активное избирательное право)",
+      "contextLt": "Piliečiai, kuriems rinkimų dieną yra sukakę 18 metų, turi rinkimų teisę.",
+      "contextRu": "Граждане, которым на день выборов исполнилось 18 лет, обладают избирательным правом."
+    },
+    {
+      "id": "num_005",
+      "category": "numbers_and_terms",
+      "article": "41 str.",
+      "termLt": "iki 16 metų mokslas privalomas",
+      "translation": "обучение до 16 лет является обязательным",
+      "contextLt": "Asmenims iki 16 metų mokslas privalomas. Mokymas valstybinėse ir savivaldybių bendrojo lavinimo, profesinėse bei aukštesniosiose mokyklose yra nemokamas.",
+      "contextRu": "Обучение лиц в возрасте до 16 лет является обязательным. Обучение в государственных и муниципальных общеобразовательных школах, профессиональных училищах и учебных заведениях верхнего уровня является бесплатным."
+    },
+    {
+      "id": "num_006",
+      "category": "numbers_and_terms",
+      "article": "55 str.",
+      "termLt": "141 Seimo narys / ketveriems metams / ne mažiau kaip 3/5",
+      "translation": "141 член Сейма / на 4 года / избрано не менее 3/5",
+      "contextLt": "Seimą sudaro Tautos atstovai - 141 Seimo narys, kurie renkami ketveriems metams ... Seimas laikomas išrinktu, kai yra išrinkta ne mažiau kaip 3/5 Seimo narių.",
+      "contextRu": "Сейм состоит из представителей Народа - 141 члена Сейма, избираемых сроком на четыре года ... Сейм считается избранным, если в него избрано не менее 3/5 членов Сейма."
+    },
+    {
+      "id": "num_007",
+      "category": "numbers_and_terms",
+      "article": "56 str.",
+      "termLt": "ne jaunesnis kaip 21 metų",
+      "translation": "не моложе 21 года (кандидат в Сейм)",
+      "contextLt": "Seimo nariu gali būti renkamas Lietuvos Respublikos pilietis, kuris nesusijęs priesaika ar pasižadėjimu užsienio valstybei ir rinkimų dieną yra ne jaunesnis kaip 21 metų bei nuolat gyvena Lietuvoje.",
+      "contextRu": "Членом Сейма может избираться гражданин Литовской Республики, не связанный присягой или обязательством с иностранным государством и достигший на день выборов не менее 21 лет, а также постоянно проживающий в Литве."
+    },
+    {
+      "id": "num_008",
+      "category": "numbers_and_terms",
+      "article": "57 str.",
+      "termLt": "spalio mėnesio antrą sekmadienį",
+      "translation": "во второе воскресенье октября (очередные выборы Сейма)",
+      "contextLt": "Eiliniai Seimo rinkimai rengiami Seimo narių įgaliojimų pabaigos metais spalio mėnesio antrą sekmadienį.",
+      "contextRu": "Очередные выборы Сейма проводятся в год истечения полномочий членов Сейма во второе воскресенье октября."
+    },
+    {
+      "id": "num_009",
+      "category": "numbers_and_terms",
+      "article": "58 str.",
+      "termLt": "30 dienų / 60 dienų / 6 mėnesiai / 3 mėnesius",
+      "translation": "30 дней / 60 дней / 6 месяцев / 3 месяца (досрочные выборы Сейма)",
+      "contextLt": "Respublikos Prezidentas negali skelbti pirmalaikių Seimo rinkimų, jeigu iki Respublikos Prezidento kadencijos pabaigos liko mažiau kaip 6 mėnesiai ... Naujo Seimo rinkimai turi būti surengti ne vėliau kaip per 3 mėnesius.",
+      "contextRu": "Президент Республики не может назначить досрочные выборы Сейма, если до истечения срока полномочий Президента Республики осталось менее 6 месяцев ... Выборы нового Сейма должны быть проведены не позднее чем в течение 3 месяцев."
+    },
+    {
+      "id": "num_010",
+      "category": "numbers_and_terms",
+      "article": "64 str.",
+      "termLt": "kovo 10 d. – birželio 30 d. / rugsėjo 10 d. – gruodžio 23 d.",
+      "translation": "весенняя сессия: 10 марта – 30 июня; осенняя сессия: 10 сентября – 23 декабря",
+      "contextLt": "Pavasario sesija prasideda kovo 10 dieną ir baigiasi birželio 30 dieną. Rudens sesija prasideda rugsėjo 10 dieną ir baigiasi gruodžio 23 dieną.",
+      "contextRu": "Весенняя сессия начинается 10 марта и заканчивается 30 июня. Осенняя сессия начинается 10 сентября и заканчивается 23 декабря."
+    },
+    {
+      "id": "num_011",
+      "category": "numbers_and_terms",
+      "article": "65 str.",
+      "termLt": "ne vėliau kaip per 15 dienų",
+      "translation": "не позднее чем в течение 15 дней (первое заседание нового Сейма)",
+      "contextLt": "Naujai išrinktą Seimą susirinkti į pirmąjį posėdį, kuris turi įvykti ne vėliau kaip per 15 dienų po Seimo išrinkimo, kviečia Respublikos Prezidentas.",
+      "contextRu": "Вновь избранный Сейм на свое первое заседание, которое должно состояться не позднее чем в течение 15 дней после избрания Сейма, созывается Президентом Республики."
+    },
+    {
+      "id": "num_012",
+      "category": "numbers_and_terms",
+      "article": "68 str.",
+      "termLt": "50 tūkstančių piliečių",
+      "translation": "50 тысяч граждан (законодательная инициатива)",
+      "contextLt": "50 tūkstančių piliečių, turinčių rinkimų teisę, gali teikti Seimui įstatymo projektą, ir jį Seimas privalo svarstyti.",
+      "contextRu": "50 тысяч граждан, обладающих избирательным правом, могут внести в Сейм проект закона, который подлежит рассмотрению Сеймом в обязательном порядке."
+    },
+    {
+      "id": "num_013",
+      "category": "numbers_and_terms",
+      "article": "71 str.",
+      "termLt": "per dešimt dienų / per 5 dienas",
+      "translation": "в течение 10 дней (закон Сейма) / в течение 5 дней (закон референдума)",
+      "contextLt": "Respublikos Prezidentas Seimo priimtą įstatymą ne vėliau kaip per dešimt dienų po įteikimo arba pasirašo ir oficialiai paskelbia, arba motyvuotai grąžina Seimui pakartotinai svarstyti.",
+      "contextRu": "Президент Республики не позднее чем в десятидневный срок после вручения закона либо подписывает и официально обнародует принятый Сеймом закон, либо возвращает его Сейму с соответствующей мотивировкой для повторного рассмотрения."
+    },
+    {
+      "id": "num_014",
+      "category": "numbers_and_terms",
+      "article": "74 str.",
+      "termLt": "3/5 visų narių / ne mažiau kaip dešimt metų",
+      "translation": "3/5 от общего числа членов (импичмент) / не менее 10 лет запрет на должности",
+      "contextLt": "Seimas 3/5 visų narių balsų dauguma gali pašalinti iš užimamų pareigų ... gali užimti Konstitucijoje nurodytas pareigas ... kai nuo Seimo sprendimo ... yra praėję ne mažiau kaip dešimt metų.",
+      "contextRu": "Сейм большинством 3/5 голосов от общего числа членов может отрешить от занимаемой должности ... может занимать указанные в Конституции должности ... если со дня решения Сейма ... прошло не менее десяти лет."
+    },
+    {
+      "id": "num_015",
+      "category": "numbers_and_terms",
+      "article": "78 str.",
+      "termLt": "trejus metus / keturiasdešimt metų / penkeriems metams / du kartus",
+      "translation": "3 года проживания / 40 лет возраст / срок 5 лет / не более 2 раз подряд (Президент)",
+      "contextLt": "Respublikos Prezidentu gali būti renkamas Lietuvos pilietis pagal kilmę, ne mažiau kaip trejus pastaruosius metus gyvenęs Lietuvoje, jeigu jam iki rinkimų dienos yra suėję ne mažiau kaip keturiasdešimt metų ... renka penkeriems metams.",
+      "contextRu": "Президентом Республики может избираться гражданин Литвы по происхождению, проживающий в течение не менее трех последних лет в Литве, если ему до дня выборов исполнилось не менее сорока лет ... избирается сроком на пять лет."
+    },
+    {
+      "id": "num_016",
+      "category": "numbers_and_terms",
+      "article": "79 str.",
+      "termLt": "20 tūkstančių rinkėjų parašų",
+      "translation": "20 тысяч подписей избирателей (регистрация кандидата в Президенты)",
+      "contextLt": "Kandidatu į Respublikos Prezidentus įregistruojamas Lietuvos Respublikos pilietis, atitinkantis 78 straipsnio pirmosios dalies sąlygas ir surinkęs ne mažiau kaip 20 tūkstančių rinkėjų parašų.",
+      "contextRu": "Кандидатом в Президенты Республики регистрируется гражданин Литовской Республики, отвечающий условиям части первой статьи 78 и собравший не менее 20 тысяч подписей избирателей."
+    },
+    {
+      "id": "num_017",
+      "category": "numbers_and_terms",
+      "article": "103 str.",
+      "termLt": "9 teisėjai / devyneriems metams / kas treji metai 1/3 / 10 metų stažas",
+      "translation": "9 судей / на 9 лет (1 срок) / каждые 3 года на 1/3 / 10 лет юридического стажа (Конституционный Суд)",
+      "contextLt": "Konstitucinį Teismą sudaro 9 teisėjai, skiriami devyneriems metams ir tik vienai kadencijai. Konstitucinis Teismas kas treji metai atnaujinamas vienu trečdaliu ... ne mažesnį kaip 10 metų teisinio ... darbo stažą.",
+      "contextRu": "Конституционный Суд состоит из 9 судей, назначаемых сроком на девять лет и только на один срок полномочий. Состав Конституционного Суда каждые три года обновляется на одну треть ... стаж юридической работы не менее 10 лет."
+    },
+    {
+      "id": "num_018",
+      "category": "numbers_and_terms",
+      "article": "129 str.",
+      "termLt": "sausio 1 d. – gruodžio 31 d.",
+      "translation": "1 января – 31 декабря (бюджетный год)",
+      "contextLt": "Biudžetiniai metai prasideda sausio 1 dieną ir baigiasi gruodžio 31 dieną.",
+      "contextRu": "Бюджетный год начинается 1 января и завершается 31 декабря."
+    },
+    {
+      "id": "num_019",
+      "category": "numbers_and_terms",
+      "article": "130 str.",
+      "termLt": "prieš 75 dienas",
+      "translation": "не позднее чем за 75 дней (внесение проекта бюджета в Сейм)",
+      "contextLt": "Valstybės biudžeto projektą sudaro Vyriausybė ir pateikia Seimui ne vėliau kaip prieš 75 dienas iki biudžetinių metų pabaigos.",
+      "contextRu": "Проект государственного бюджета составляется Правительством и вносит в Сейм не позднее чем за 75 дней до завершения бюджетного года."
+    },
+    {
+      "id": "num_020",
+      "category": "numbers_and_terms",
+      "article": "144 str.",
+      "termLt": "iki šešių mėnesių",
+      "translation": "до 6 месяцев (срок чрезвычайного положения)",
+      "contextLt": "Jeigu Valstybėje iškyla grėsmė konstitucinei santvarkai ar visuomenės rimčiai, Seimas gali visoje valstybės teritorijoje ar jos dalyje įvesti nepaprastąją padėtį. Jos trukmė - iki šešių mėnesių.",
+      "contextRu": "При возникновении в Государстве угрозы конституционному строю или общественному спокойствию Сейм может на всей территории государства или ее части ввести чрезвычайное положение. Его продолжительность - до шести месяцев."
+    },
+    {
+      "id": "num_021",
+      "category": "numbers_and_terms",
+      "article": "147–148 str.",
+      "termLt": "1/4 Seimo narių arba 300 tūkst. rinkėjų / 3/4 piliečių / 2/3 Seimo narių (2 kartus kas 3 mėn.)",
+      "translation": "инициатива поправок: 1/4 Сейма или 300 тыс. граждан; ст. 1: 3/4 на референдуме; остальные главы: 2/3 Сейма дважды с перерывом 3 мес.",
+      "contextLt": "Sumanymą keisti ar papildyti Lietuvos Respublikos Konstituciją turi teisę pateikti Seimui ne mažesnė kaip 1/4 visų Seimo narių grupė arba ne mažiau kaip 300 tūkstančių rinkėjų.",
+      "contextRu": "Внести в Сейм предложение относительно изменения или дополнения Конституции Литовской Республики имеет право группа членов Сейма в составе не менее 1/4 от общего числа членов Сейма или не менее 300 тысяч избирателей."
+    },
+    {
+      "id": "mw_018",
+      "category": "marker_words",
+      "article": "1 str.",
+      "termLt": "nepriklausoma demokratinė respublika",
+      "translation": "независимая демократическая республика",
+      "contextLt": "Lietuvos valstybė yra nepriklausoma demokratinė respublika.",
+      "contextRu": "Литовское государство является независимой демократической республикой."
+    },
+    {
+      "id": "mw_019",
+      "category": "marker_words",
+      "article": "4 str.",
+      "termLt": "tiesiogiai ar per ... atstovus",
+      "translation": "непосредственно или через ... представителей",
+      "contextLt": "Aukščiausią suverenią galią Tauta vykdo tiesiogiai ar per demokratiškai išrinktus savo atstovus.",
+      "contextRu": "Высшую суверенную волю Народ осуществляет непосредственно или через своих представителей, избранных демократическим путем."
+    },
+    {
+      "id": "mw_020",
+      "category": "marker_words",
+      "article": "6 str.",
+      "termLt": "vientisas ir tiesiogiai taikomas aktas",
+      "translation": "целостный и непосредственно применяемый акт",
+      "contextLt": "Konstitucija yra vientisas ir tiesiogiai taikomas aktas. Kiekvienas savo teises gali ginti remdamasis Konstitucija.",
+      "contextRu": "Конституция является целостным и непосредственно применяемым актом. Каждый может защищать свои права, основываясь на Конституции."
+    },
+    {
+      "id": "mw_021",
+      "category": "marker_words",
+      "article": "7 str.",
+      "termLt": "negalioja / neatleidžia nuo atsakomybės",
+      "translation": "недействителен / не освобождает от ответственности",
+      "contextLt": "Negalioja joks įstatymas ar kitas aktas priešingas Konstitucijai. Galioja tik paskelbti įstatymai. Įstatymo nežinojimas neatleidžia nuo atsakomybės.",
+      "contextRu": "Недействительным является любой закон или иной акт, противоречащий Конституции. Действительны только обнародованные законы. Незнание закона не освобождает от ответственности."
+    },
+    {
+      "id": "mw_022",
+      "category": "marker_words",
+      "article": "11 str.",
+      "termLt": "vientisa ir nedalijama",
+      "translation": "единая и неделимая",
+      "contextLt": "Lietuvos valstybės teritorija yra vientisa ir nedalijama į jokius valstybinius darinius.",
+      "contextRu": "Территория Литовского государства является единой и не делима на какие-либо государственные образования."
+    },
+    {
+      "id": "mw_023",
+      "category": "marker_words",
+      "article": "18 str.",
+      "termLt": "prigimtinės",
+      "translation": "естественные (о правах и свободах)",
+      "contextLt": "Žmogaus teisės ir laisvės yra prigimtinės.",
+      "contextRu": "Права и свободы человека являются естественными."
+    },
+    {
+      "id": "mw_024",
+      "category": "marker_words",
+      "article": "24 str.",
+      "termLt": "be gyventojo sutikimo neleidžiama",
+      "translation": "без согласия жильца не разрешается",
+      "contextLt": "Žmogaus būstas neliečiamas. Be gyventojo sutikimo įeiti į būstą neleidžiama kitaip, kaip tik teismo sprendimu arba įstatymo nustatyta tvarka.",
+      "contextRu": "Жилище человека неприкосновенно. Без согласия жильца войти в жилище не разрешается иначе, как только на основании решения суда или в установленном законом порядке."
+    },
+    {
+      "id": "mw_025",
+      "category": "marker_words",
+      "article": "26 str.",
+      "termLt": "nevaržoma",
+      "translation": "неограниченная / не подлежащая стеснению",
+      "contextLt": "Minties, tikėjimo ir sąžinės laisvė yra nevaržoma.",
+      "contextRu": "Свобода мысли, вероисповедания и совести ограничению не подлежит."
+    },
+    {
+      "id": "mw_026",
+      "category": "marker_words",
+      "article": "28 str.",
+      "termLt": "privalo laikytis",
+      "translation": "обязан соблюдать",
+      "contextLt": "Įgyvendindamas savo teises ir naudodamasis savo laisvėmis, žmogus privalo laikytis Lietuvos Respublikos Konstitucijos ir įstatymų.",
+      "contextRu": "Осуществляя свои права и пользуясь своими свободами, человек обязан соблюдать Конституцию и законы Литовской Республики."
+    },
+    {
+      "id": "mw_027",
+      "category": "marker_words",
+      "article": "31 str.",
+      "termLt": "už tą patį nusikaltimą antrą kartą",
+      "translation": "за одно и то же преступление второй раз",
+      "contextLt": "Niekas negali būti baudžiamas už tą patį nusikaltimą antrą kartą.",
+      "contextRu": "Никто не может быть наказан за одно и то же преступление второй раз."
+    },
+    {
+      "id": "mw_028",
+      "category": "marker_words",
+      "article": "36 str.",
+      "termLt": "be ginklo į taikius susirinkimus",
+      "translation": "без оружия на мирные собрания",
+      "contextLt": "Negalima drausti ar trukdyti piliečiams rinktis be ginklo į taikius susirinkimus.",
+      "contextRu": "Нельзя запрещать или препятствовать гражданам собираться без оружия на мирные собрания."
+    },
+    {
+      "id": "mw_029",
+      "category": "marker_words",
+      "article": "43 str.",
+      "termLt": "nėra valstybinės religijos",
+      "translation": "нет государственной религии",
+      "contextLt": "Lietuvoje nėra valstybinės religijos.",
+      "contextRu": "В Литве нет государственной религии."
+    },
+    {
+      "id": "mw_030",
+      "category": "marker_words",
+      "article": "44 str.",
+      "termLt": "cenzūra draudžiama / negali monopolizuoti",
+      "translation": "цензура запрещается / не могут монополизировать",
+      "contextLt": "Masinės informacijos cenzūra draudžiama. Valstybė, politinės partijos ... negali monopolizuoti masinės informacijos priemonių.",
+      "contextRu": "Цензура массовой информации запрещается. Государство, политические партии ... не могут монополизировать средства массовой информации."
+    },
+    {
+      "id": "mw_031",
+      "category": "marker_words",
+      "article": "48 str.",
+      "termLt": "priverčiamasis darbas draudžiamas",
+      "translation": "принудительный труд запрещён",
+      "contextLt": "Priverčiamasis darbas draudžiamas.",
+      "contextRu": "Принудительный труд запрещен."
+    },
+    {
+      "id": "mw_032",
+      "category": "marker_words",
+      "article": "62 str.",
+      "termLt": "be Seimo sutikimo negali būti traukiamas baudžiamojon atsakomybėn",
+      "translation": "без согласия Сейма не может быть привлечён к уголовной ответственности",
+      "contextLt": "Seimo narys be Seimo sutikimo negali būti traukiamas baudžiamojon atsakomybėn, suimamas, negali būti kitaip suvaržoma jo laisvė.",
+      "contextRu": "Член Сейма без согласия Сейма не может быть привлечен к уголовной ответственности, арестован, не может быть иным образом ограничена его свобода."
+    },
+    {
+      "id": "mw_033",
+      "category": "marker_words",
+      "article": "96 str.",
+      "termLt": "solidariai atsako Seimui",
+      "translation": "несёт солидарную ответственность перед Сеймом",
+      "contextLt": "Lietuvos Respublikos Vyriausybė solidariai atsako Seimui už bendrą Vyriausybės veiklą.",
+      "contextRu": "Правительство Литовской Республики несет солидарную ответственность перед Сеймом за общую деятельность Правительства."
+    },
+    {
+      "id": "mw_034",
+      "category": "marker_words",
+      "article": "147 str.",
+      "termLt": "nepaprastosios padėties ar karo padėties metu negali būti taisoma",
+      "translation": "во время чрезвычайного или военного положения не может изменяться",
+      "contextLt": "Nepaprastosios padėties ar karo padėties metu Konstitucija negali būti taisoma.",
+      "contextRu": "Во время чрезвычайного или военного положения внесение поправок в Конституцию не допускается."
+    },
+    {
+      "id": "auth_015",
+      "category": "authorities",
+      "article": "35 str.",
+      "termLt": "politinės partijos, bendrijos ir asociacijos",
+      "translation": "политические партии, общества и ассоциации",
+      "contextLt": "Piliečiams laiduojama teisė laisvai vienytis į bendrijas, politines partijas ar asociacijas.",
+      "contextRu": "Гражданам гарантируется право на свободное объединение в общества, политические партии или ассоциации."
+    },
+    {
+      "id": "auth_016",
+      "category": "authorities",
+      "article": "40 str.",
+      "termLt": "valstybinės ir savivaldybių mokymo ir auklėjimo įstaigos / aukštosios mokyklos",
+      "translation": "государственные и муниципальные учебно-воспитательные учреждения / высшие школы",
+      "contextLt": "Valstybinės ir savivaldybių mokymo ir auklėjimo įstaigos yra pasaulietinės. ... Aukštosioms mokykloms suteikiama autonomija.",
+      "contextRu": "Государственные и муниципальные учебно-воспитательные учреждения являются светскими. ... Высшим учебным заведениям предоставляется автономия."
+    },
+    {
+      "id": "auth_017",
+      "category": "authorities",
+      "article": "43 str.",
+      "termLt": "tradicinės bažnyčios bei religinės organizacijos",
+      "translation": "традиционные церкви и религиозные организации",
+      "contextLt": "Valstybė pripažįsta tradicines Lietuvoje bažnyčias bei religines organizacijas.",
+      "contextRu": "Государство признает традиционные в Литве церкви и религиозные организации."
+    },
+    {
+      "id": "auth_018",
+      "category": "authorities",
+      "article": "45 str.",
+      "termLt": "piliečių tautinės bendrijos",
+      "translation": "национальные общины граждан",
+      "contextLt": "Piliečių tautinės bendrijos savo tautinės kultūros reikalus, švietimą, labdarą, savitarpio pagalbą tvarko savarankiškai.",
+      "contextRu": "Национальные общины граждан самостоятельно занимаются делами своей национальной культуры, просвещением, благотворительностью, взаимопомощью."
+    },
+    {
+      "id": "auth_019",
+      "category": "authorities",
+      "article": "50 str.",
+      "termLt": "profesinės sąjungos",
+      "translation": "профессиональные союзы (профсоюзы)",
+      "contextLt": "Profesinės sąjungos kuriasi laisvai ir veikia savarankiškai. Jos gina darbuotojų profesines, ekonomines bei socialines teises bei interesus.",
+      "contextRu": "Профессиональные союзы создаются свободно и действуют самостоятельно. Они защищают профессиональные, социально-экономические права и интересы работников."
+    },
+    {
+      "id": "auth_020",
+      "category": "authorities",
+      "article": "55 str.",
+      "termLt": "Seimas (Tautos atstovai)",
+      "translation": "Сейм (представители Народа)",
+      "contextLt": "Seimą sudaro Tautos atstovai - 141 Seimo narys, kurie renkami ketveriems metams.",
+      "contextRu": "Сейм состоит из представителей Народа - 141 члена Сейма, избираемых сроком на четыре года."
+    },
+    {
+      "id": "auth_021",
+      "category": "authorities",
+      "article": "66 str.",
+      "termLt": "Seimo Pirmininkas ir jo pavaduotojas",
+      "translation": "Председатель Сейма и его заместитель",
+      "contextLt": "Seimo posėdžiams vadovauja Seimo Pirmininkas arba jo pavaduotojas.",
+      "contextRu": "Заседания Сейма ведет Председатель Сейма или его заместитель."
+    },
+    {
+      "id": "auth_022",
+      "category": "authorities",
+      "article": "67 str.",
+      "termLt": "Lietuvos Respublikos ministerijos",
+      "translation": "министерства Литовской Республики",
+      "contextLt": "Seimas: 8) Vyriausybės siūlymu steigia ir panaikina Lietuvos Respublikos ministerijas.",
+      "contextRu": "Сейм: 8) по предложению Правительства образует или упраздняет министерства Литовской Республики."
+    },
+    {
+      "id": "auth_023",
+      "category": "authorities",
+      "article": "67 str.",
+      "termLt": "Lietuvos banko valdybos pirmininkas",
+      "translation": "председатель правления Банка Литвы",
+      "contextLt": "Seimas: 11) skiria ir atleidžia valstybės kontrolierių, Lietuvos banko valdybos pirmininką.",
+      "contextRu": "Сейм: 11) назначает и освобождает государственного контролера, председателя правления Банка Литвы."
+    },
+    {
+      "id": "auth_024",
+      "category": "authorities",
+      "article": "84 str.",
+      "termLt": "kariuomenės vadas ir saugumo tarnybos vadovas",
+      "translation": "командующий войсками и руководитель службы безопасности",
+      "contextLt": "Respublikos Prezidentas: 14) Seimo pritarimu skiria ir atleidžia kariuomenės vadą ir saugumo tarnybos vadovą.",
+      "contextRu": "Президент Республики: 14) с одобрения Сейма назначает и освобождает командующего войсками и руководителя службы безопасности."
+    },
+    {
+      "id": "auth_025",
+      "category": "authorities",
+      "article": "94 str.",
+      "termLt": "Lietuvos Respublikos Vyriausybė",
+      "translation": "Правительство Литовской Республики",
+      "contextLt": "Lietuvos Respublikos Vyriausybė: 1) tvarko krašto reikalus, saugo Lietuvos Respublikos teritorijos neliečiamybę, garantuoja valstybės saugumą ir viešąją tvarką.",
+      "contextRu": "Правительство Литовской Республики: 1) управляет делами края, охраняет территориальную неприкосновенность Литовской Республики, гарантирует государственную безопасность и общественный порядок."
+    },
+    {
+      "id": "auth_026",
+      "category": "authorities",
+      "article": "97 str.",
+      "termLt": "Ministras Pirmininkas",
+      "translation": "Премьер-министр",
+      "contextLt": "Ministras Pirmininkas atstovauja Lietuvos Respublikos Vyriausybei ir vadovauja jos veiklai.",
+      "contextRu": "Премьер-министр представляет Правительство Литовской Республики и руководит его деятельностью."
+    },
+    {
+      "id": "auth_027",
+      "category": "authorities",
+      "article": "111 str.",
+      "termLt": "specializuoti teismai",
+      "translation": "специализированные суды",
+      "contextLt": "Administracinių, darbo, šeimos ir kitų kategorijų byloms nagrinėti pagal įstatymą gali būti įsteigti specializuoti teismai.",
+      "contextRu": "Для рассмотрения дел по административным, трудовым, семейным делам и по делам других категорий в соответствии с законом могут быть учреждены специализированные суды."
+    },
+    {
+      "id": "auth_028",
+      "category": "authorities",
+      "article": "118 str.",
+      "termLt": "prokuroras / Generalinė prokuratūra ir teritorinės prokuratūros",
+      "translation": "прокурор / Генеральная прокуратура и территориальные прокуратуры",
+      "contextLt": "Ikiteisminį tyrimą organizuoja ir jam vadovauja, valstybinį kaltinimą baudžiamosiose bylose palaiko prokuroras. ... Lietuvos Respublikos prokuratūra yra Generalinė prokuratūra ir teritorinės prokuratūros.",
+      "contextRu": "Досудебное расследование организует и им руководит, государственное обвинение по уголовным делам поддерживает прокурор. ... Прокуратура Литовской Республики - это Генеральная прокуратура и территориальные прокуратуры."
+    },
+    {
+      "id": "auth_029",
+      "category": "authorities",
+      "article": "123 str.",
+      "termLt": "Vyriausybės skiriami atstovai",
+      "translation": "представители, назначаемые Правительством",
+      "contextLt": "Ar savivaldybės laikosi Konstitucijos ir įstatymų, ar vykdo Vyriausybės sprendimus, prižiūri Vyriausybės skiriami atstovai.",
+      "contextRu": "Надзор за соблюдением самоуправлениями Конституции и законов, за исполнением решений Правительства осуществляется назначенными Правительством представителями."
+    },
+    {
+      "id": "auth_030",
+      "category": "authorities",
+      "article": "141 str.",
+      "termLt": "Vyriausiasis valstybės ginkluotųjų pajėgų vadas / krašto apsaugos ministras",
+      "translation": "Главнокомандующий вооружёнными силами государства / министр охраны края",
+      "contextLt": "Vyriausiasis valstybės ginkluotųjų pajėgų vadas yra Respublikos Prezidentas. ... Krašto apsaugos ministru negali būti neišėjęs į atsargą karys.",
+      "contextRu": "Президент Республики является Главнокомандующим вооруженными силами государства. ... Министром охраны края не может быть не вышедший в отставку военнослужащий."
+    },
+    {
+      "id": "num_022",
+      "category": "numbers_and_terms",
+      "article": "58 str.",
+      "termLt": "per 30 dienų / per 60 dienų",
+      "translation": "в течение 30 дней / 60 дней по программе Правительства",
+      "contextLt": "jeigu Seimas per 30 dienų nuo pateikimo nepriėmė sprendimo dėl naujos Vyriausybės programos arba nuo Vyriausybės programos pirmojo pateikimo per 60 dienų du kartus iš eilės nepritarė Vyriausybės programai.",
+      "contextRu": "если Сеймом в течение 30 дней после представления не было принято решение о новой программе Правительства или после первого представления программы Правительства в течение 60 дней два раза подряд не была одобрена программа Правительства."
+    },
+    {
+      "id": "num_023",
+      "category": "numbers_and_terms",
+      "article": "58 str.",
+      "termLt": "mažiau kaip 6 mėnesiai / po pirmalaikių rinkimų nepraėjo 6 mėnesiai",
+      "translation": "менее 6 месяцев до конца срока Президента / не прошло 6 месяцев после досрочных выборов",
+      "contextLt": "Respublikos Prezidentas negali skelbti pirmalaikių Seimo rinkimų, jeigu iki Respublikos Prezidento kadencijos pabaigos liko mažiau kaip 6 mėnesiai, taip pat jeigu po pirmalaikių Seimo rinkimų nepraėjo 6 mėnesiai.",
+      "contextRu": "Президент Республики не может назначить досрочные выборы Сейма, если до истечения срока полномочий Президента Республики осталось менее 6 месяцев, а также, если после досрочных выборов Сейма не прошло 6 месяцев."
+    },
+    {
+      "id": "num_024",
+      "category": "numbers_and_terms",
+      "article": "61 str.",
+      "termLt": "ne mažesnė kaip 1/5 Seimo narių grupė / pusės visų Seimo narių balsų dauguma",
+      "translation": "группа не менее 1/5 членов Сейма (интерпелляция) / большинство половины всех членов Сейма (недоверие)",
+      "contextLt": "Sesijos metu ne mažesnė kaip 1/5 Seimo narių grupė gali pateikti interpeliaciją Ministrui Pirmininkui ar ministrui. ... gali ... pusės visų Seimo narių balsų dauguma pareikšti nepasitikėjimą.",
+      "contextRu": "Во время сессии группой в составе не менее 1/5 членов Сейма может быть внесена интерпелляция Премьер-министру или министру. ... может ... большинством половины голосов от общего числа членов Сейма выразить недоверие."
+    },
+    {
+      "id": "num_025",
+      "category": "numbers_and_terms",
+      "article": "64 str.",
+      "termLt": "ne mažiau kaip trečdalio visų Seimo narių siūlymu",
+      "translation": "по предложению не менее 1/3 всех членов Сейма (внеочередная сессия)",
+      "contextLt": "Neeilines sesijas šaukia Seimo Pirmininkas ne mažiau kaip trečdalio visų Seimo narių siūlymu.",
+      "contextRu": "Внеочередные сессии созываются Председателем Сейма по предложению не менее трети от общего числа членов Сейма."
+    },
+    {
+      "id": "num_026",
+      "category": "numbers_and_terms",
+      "article": "69 str.",
+      "termLt": "daugiau kaip pusė visų Seimo narių / ne mažesne kaip 3/5 visų Seimo narių balsų dauguma",
+      "translation": "более половины всех членов Сейма (принятие конституционного закона) / не менее 3/5 (изменение его)",
+      "contextLt": "Lietuvos Respublikos konstituciniai įstatymai priimami, jeigu už juos balsuoja daugiau kaip pusė visų Seimo narių, o keičiami ne mažesne kaip 3/5 visų Seimo narių balsų dauguma.",
+      "contextRu": "Конституционные законы Литовской Республики принимаются, если за них проголосовало более половины от общего числа членов Сейма, а изменения в них вносятся большинством голосов не менее чем 3/5 от общего числа членов Сейма."
+    },
+    {
+      "id": "num_027",
+      "category": "numbers_and_terms",
+      "article": "72 str.",
+      "termLt": "daugiau kaip 1/2 / ne mažiau kaip 3/5 / ne vėliau kaip per tris dienas",
+      "translation": "при повторном рассмотрении вето: более 1/2 (обычный закон), не менее 3/5 (конституционный); подписание за 3 дня",
+      "contextLt": "Pakartotinai Seimo apsvarstytas įstatymas laikomas priimtu, ... jeigu už įstatymą balsavo daugiau kaip 1/2, o už konstitucinį įstatymą ne mažiau kaip 3/5 visų Seimo narių. Tokius įstatymus Respublikos Prezidentas privalo ne vėliau kaip per tris dienas pasirašyti.",
+      "contextRu": "Повторно рассмотренный Сеймом закон считается принятым, ... если за закон проголосовало более 1/2, а за конституционный закон не менее 3/5 от общего числа членов Сейма. Такие законы Президент Республики обязан не позднее чем в течение трех дней подписать."
+    },
+    {
+      "id": "num_028",
+      "category": "numbers_and_terms",
+      "article": "80 str.",
+      "termLt": "paskutinį sekmadienį likus dviem mėnesiams",
+      "translation": "в последнее воскресенье за 2 месяца до окончания срока Президента",
+      "contextLt": "Respublikos Prezidento eiliniai rinkimai vykdomi paskutinį sekmadienį likus dviem mėnesiams iki Respublikos Prezidento kadencijos pabaigos.",
+      "contextRu": "Очередные выборы Президента Республики проводятся в последнее воскресенье за два месяца до истечения срока полномочий Президента Республики."
+    },
+    {
+      "id": "num_029",
+      "category": "numbers_and_terms",
+      "article": "81 str.",
+      "termLt": "ne mažiau kaip pusei / ne mažiau kaip 1/3 / po dviejų savaičių",
+      "translation": "явка не менее 1/2 (или не менее 1/3 голосов всех избирателей при явке < 1/2) / 2-й тур через 2 недели",
+      "contextLt": "Jeigu rinkimuose dalyvavo mažiau kaip pusė visų rinkėjų, išrinktu laikomas tas kandidatas, kuris gavo daugiausia, bet ne mažiau kaip 1/3 visų rinkėjų balsų. ... po dviejų savaičių rengiamas pakartotinis balsavimas.",
+      "contextRu": "Если в выборах приняло участие менее половины всех избирателей, избранным считается кандидат, набравший наибольшее число голосов, но не менее 1/3 голосов от общего числа избирателей. ... через две недели проводится повторное голосование."
+    },
+    {
+      "id": "num_030",
+      "category": "numbers_and_terms",
+      "article": "84 str. (8 p.) & 92 str.",
+      "termLt": "ne vėliau kaip per 15 dienų",
+      "translation": "не позднее чем в течение 15 дней (представление кандидатуры Премьер-министра / Правительства)",
+      "contextLt": "Vyriausybei atsistatydinus ar Vyriausybei grąžinus įgaliojimus, ne vėliau kaip per 15 dienų teikia Seimui svarstyti Ministro Pirmininko kandidatūrą.",
+      "contextRu": "В случае отставки Правительства или сложения Правительством своих полномочий не позднее чем в течение 15 дней вносит на рассмотрение Сейма кандидатуру Премьер-министра."
+    },
+    {
+      "id": "num_031",
+      "category": "numbers_and_terms",
+      "article": "87 str.",
+      "termLt": "per 30 dienų / daugiau kaip trys metai",
+      "translation": "в течение 30 дней (досрочные выборы Президента) / более 3 лет (считается 2-м сроком)",
+      "contextLt": "naujai išrinktas Seimas 3/5 visų Seimo narių balsų dauguma per 30 dienų nuo pirmosios posėdžio dienos gali paskelbti pirmalaikius Respublikos Prezidento rinkimus. ... jeigu iki rinkimų praėjo daugiau kaip trys metai jo pirmosios kadencijos laiko.",
+      "contextRu": "вновь избранный Сейм большинством 3/5 голосов от общего числа членов Сейма в течение 30 дней со дня первого заседания может назначить досрочные выборы Президента Республики. ... если до выборов прошло более трех лет первого срока его полномочий."
+    },
+    {
+      "id": "num_032",
+      "category": "numbers_and_terms",
+      "article": "89 str.",
+      "termLt": "ne vėliau kaip per 10 dienų / ne vėliau kaip per du mėnesius",
+      "translation": "назначить выборы Президента не позднее чем за 10 дней, провести — не позднее чем за 2 месяца",
+      "contextLt": "Išvardytais atvejais Seimas ne vėliau kaip per 10 dienų privalo paskirti Respublikos Prezidento rinkimus, kurie turi būti surengti ne vėliau kaip per du mėnesius.",
+      "contextRu": "В перечисленных случаях Сейм не позднее чем в течение 10 дней обязан назначить выборы Президента Республики, которые должны быть проведены не позднее чем в течение двух месяцев."
+    },
+    {
+      "id": "num_033",
+      "category": "numbers_and_terms",
+      "article": "97 str.",
+      "termLt": "ne ilgesniam kaip 60 dienų laikui",
+      "translation": "на срок не более 60 дней (временное замещение Премьер-министра)",
+      "contextLt": "Kol nėra Ministro Pirmininko ar jis negali eiti savo pareigų, Respublikos Prezidentas ne ilgesniam kaip 60 dienų laikui Ministro Pirmininko teikimu paveda vienam iš ministrų jį pavaduoti.",
+      "contextRu": "В отсутствие Премьер-министров или в случае невозможности им исполнять свои обязанности Президент Республики на срок не более чем 60 дней по представлению Премьер-министра поручает одному из министров замещать его."
+    },
+    {
+      "id": "num_034",
+      "category": "numbers_and_terms",
+      "article": "101 str.",
+      "termLt": "daugiau kaip pusė ministrų / du kartus iš eilės",
+      "translation": "сменилось более половины министров / дважды подряд не одобрена программа",
+      "contextLt": "Kai pasikeičia daugiau kaip pusė ministrų, Vyriausybė turi iš naujo gauti Seimo įgaliojimus. ... 1) kai Seimas du kartus iš eilės nepritaria naujai sudarytos Vyriausybės programai.",
+      "contextRu": "Если меняется свыше половины министров, Правительство должно вновь получить полномочия от Сейма. ... 1) если Сейм два раза подряд не одобряет программу вновь образованного Правительства."
+    },
+    {
+      "id": "num_035",
+      "category": "numbers_and_terms",
+      "article": "106 str.",
+      "termLt": "ne mažiau kaip 1/5 visų Seimo narių",
+      "translation": "не менее 1/5 всех членов Сейма (право обращения в Конституционный Суд)",
+      "contextLt": "Teisę kreiptis į Konstitucinį Teismą dėl 105 straipsnio pirmojoje dalyje nurodytų aktų turi Vyriausybė, ne mažiau kaip 1/5 visų Seimo narių, taip pat teismai.",
+      "contextRu": "Право обращения в Конституционный Суд по поводу указанных в части первой статьи 105 актов имеют Правительство, не менее 1/5 от общего числа членов Сейма, а также суды."
+    },
+    {
+      "id": "num_036",
+      "category": "numbers_and_terms",
+      "article": "119 str.",
+      "termLt": "ketveriems metams",
+      "translation": "на 4 года (срок полномочий советов самоуправлений и мэров)",
+      "contextLt": "Savivaldybių tarybų nariais ... savivaldybių merais ... ketveriems metams renka Lietuvos Respublikos piliečiai ir kiti nuolatiniai administracinio vieneto gyventojai.",
+      "contextRu": "Членами советов самоуправлений ... мэрами самоуправлений ... на четыре года избираются граждане Литовской Республики и другие постоянные жители административной единицы."
+    },
+    {
+      "id": "num_037",
+      "category": "numbers_and_terms",
+      "article": "126 str. & 133 str.",
+      "termLt": "penkeriems metams",
+      "translation": "на 5 лет (председатель правления Банка Литвы и государственный контролёр)",
+      "contextLt": "Lietuvos banko valdybos pirmininką skiria penkeriems metams Seimas Respublikos Prezidento teikimu. ... valstybės kontrolierių, kurį penkeriems metams Respublikos Prezidento teikimu skiria Seimas.",
+      "contextRu": "Председатель правления Банка Литвы назначается Сеймом сроком на пять лет по представлению Президента Республики. ... государственный контролер, который сроком на пять лет по представлению Президента Республики назначается Сеймом."
+    },
+    {
+      "id": "num_038",
+      "category": "numbers_and_terms",
+      "article": "132 str. & 143 str. & 149 str.",
+      "termLt": "1/12 išlaidų / po trijų mėnesių karui pasibaigus / ne anksčiau kaip po vieno mėnesio",
+      "translation": "1/12 расходов прошлого года (если бюджет не утверждён вовремя) / не позднее 3 мес. после войны / поправка вступает в силу не ранее чем через 1 мес.",
+      "contextLt": "Jeigu valstybės biudžetas laiku nepatvirtinamas, jo išlaidos biudžetinių metų pradžioje kiekvieną mėnesį negali viršyti praėjusių metų valstybės biudžeto 1/12 išlaidų. ... Įstatymas dėl Konstitucijos keitimo įsigalioja ne anksčiau kaip po vieno mėnesio nuo jo priėmimo.",
+      "contextRu": "Если государственный бюджет своевременно не утверждается, его расходы в начале бюджетного года на каждый месяц не могут превышать 1/12 размера расходов государственного бюджета за предыдущий год. ... Закон об изменении Конституции вступает в силу не ранее чем через один месяц после его принятия."
+    },
+    {
+      "id": "mw_035",
+      "category": "marker_words",
+      "article": "15 str.",
+      "termLt": "išimtinė nuosavybė",
+      "translation": "исключительная собственность",
+      "contextLt": "Žemės gelmės, taip pat valstybinės reikšmės vidaus vandenys, miškai, parkai, keliai, istorijos, archeologijos ir kultūros objektai priklauso išimtine nuosavybės teise Lietuvos Respublikai.",
+      "contextRu": "Недра земли, а также внутренние воды государственного значения, леса, парки, дороги, объекты истории, археологии и культуры принадлежат на праве исключительной собственности Литовской Республике."
+    },
+    {
+      "id": "mw_036",
+      "category": "marker_words",
+      "article": "19 str.",
+      "termLt": "saugoma įstatymo",
+      "translation": "охраняется законом (право на жизнь)",
+      "contextLt": "Žmogaus teisę į gyvybę saugo įstatymas.",
+      "contextRu": "Право человека на жизнь охраняется законом."
+    },
+    {
+      "id": "mw_037",
+      "category": "marker_words",
+      "article": "21 str.",
+      "termLt": "draudžiama kankinti, žaloti",
+      "translation": "запрещается пытать, наносить телесные повреждения",
+      "contextLt": "Žmogaus asmuo neliečiamas. ... Draudžiama žmogų kankinti, žaloti, žeminti jo orumą, žiauriai su juo elgtis.",
+      "contextRu": "Личность человека неприкосновенна. ... Запрещается человека пытать, наносить ему телесные повреждения, унижать его достоинство, жестоко с ним обращаться."
+    },
+    {
+      "id": "mw_038",
+      "category": "marker_words",
+      "article": "33 str.",
+      "termLt": "lygios teisės",
+      "translation": "равные права (участвовать в управлении государством)",
+      "contextLt": "Piliečiai, turintys rinkimų teisę, turi teisę lygiomis sąlygomis dalyvauti valdant savo šalį.",
+      "contextRu": "Граждане, обладающие избирательным правом, имеют право на равных условиях участвовать в управлении своей страной."
+    },
+    {
+      "id": "mw_039",
+      "category": "marker_words",
+      "article": "47 str.",
+      "termLt": "pagal konstitucinį įstatymą",
+      "translation": "в соответствии с конституционным законом",
+      "contextLt": "Žemė, vidaus vandenys ir miškai gali būti įsigyti nuosavybėn tik Lietuvos Respublikos piliečiams ir užsienio subjektams, atitinkantiems konstitucinio įstatymo nustatytus kriterijus.",
+      "contextRu": "Земля, внутренние воды и леса могут быть приобретены в собственность только гражданами Литовской Республики и иностранными субъектами, отвечающими установленным конституционным законом критериям."
+    },
+    {
+      "id": "mw_040",
+      "category": "marker_words",
+      "article": "109 str.",
+      "termLt": "tik įstatymui",
+      "translation": "только закону (независимость судей и судов)",
+      "contextLt": "Teisingumą Lietuvos Respublikoje vykdo tik teismai. Teisėjas ir teismai, vykdydami teisingumą, yra nepriklausomi. Nagrinėdami bylas, teisėjai klauso tik įstatymo.",
+      "contextRu": "Правосудие в Литовской Республике осуществляется только судами. Судья и суды при осуществлении правосудия независимы. При рассмотрении дел судьи подчиняются только закону."
+    },
+    {
+      "id": "mw_041",
+      "category": "marker_words",
+      "article": "142 str.",
+      "termLt": "kai kyla grėsmė",
+      "translation": "когда возникает угроза (введение военного положения или мобилизации)",
+      "contextLt": "Jeigu valstybės teritorijoje gresia ginkluotas užpuolimas, daro neįmanomą konstitucinių valstybės valdžios institucijų funkcionavimą, Respublikos Prezidentas nedelsdamas priima sprendimą dėl karo padėties įvedimo, paskelbia mobilizaciją.",
+      "contextRu": "Если на территории государства возникает угроза вооруженного нападения, делающая невозможным функционирование конституционных институтов государственной власти, Президент Республики незамедлительно принимает решение о введении военного положения, объявляет мобилизацию."
+    },
+    {
+      "id": "mw_042",
+      "category": "marker_words",
+      "article": "150 str.",
+      "termLt": "sudėtinė dalis",
+      "translation": "составная часть (Конституции)",
+      "contextLt": "Lietuvos Respublikos Konstituciją sudaro: Lietuvos valstybės įstatymas „Dėl Lietuvos valstybės“; Konstitucinis aktas „Dėl Lietuvos Respublikos nesijungimo prie postsovietinių Rytų sąjungų“; 1990 m. kovo 11 d. Aktas „Dėl Lietuvos nepriklausomos valstybės atstatymo“.",
+      "contextRu": "Конституцию Литовской Республики составляют: Закон Литовского государства «О Литовском государстве»; Конституционный акт «О неприсоединении Литовской Республики к постсоветским Восточным союзам»; Акт от 11 марта 1990 г. «О восстановлении независимого Литовского государства»."
+    },
+    {
+      "id": "auth_031",
+      "category": "authorities",
+      "article": "38 str.",
+      "termLt": "šeima",
+      "translation": "семья (основа общества и государства)",
+      "contextLt": "Šeima yra visuomenės ir valstybės pagrindas. ... Santuoka sudaroma laisvu vyro ir moters sutarimu.",
+      "contextRu": "Семья является основой общества и государства. ... Брак заключается по свободному согласию мужчины и женщины."
+    },
+    {
+      "id": "auth_032",
+      "category": "authorities",
+      "article": "104 str.",
+      "termLt": "Konstitucinio Teismo teisėjai",
+      "translation": "судьи Конституционного Суда",
+      "contextLt": "Konstitucinio Teismo teisėjus į pareigas skiria ir iš jų atleidžia Seimas. Po trečdalį Konstitucinio Teismo teisėjų Seimui teikia Respublikos Prezidentas, Seimo Pirmininkas ir Aukščiausiojo Teismo pirmininkas.",
+      "contextRu": "Судей Конституционного Суда назначает на должность и освобождает от нее Сейм. По одной трети судей Конституционного Суда Сейму представляют Президент Республики, Председатель Сейма и председатель Верховного Суда."
+    },
+    {
+      "id": "auth_033",
+      "category": "authorities",
+      "article": "112 str.",
+      "termLt": "speciali įstatymo numatyta teisėjų institucija",
+      "translation": "специальный предусмотренный законом орган судей",
+      "contextLt": "Teisėjų skyrimo, paaukštinimo, perkėlimo ar atleidimo iš pareigų klausimais Respublikos Prezidentui pataria speciali įstatymo numatyta teisėjų institucija.",
+      "contextRu": "По вопросам назначения, повышения в должности, перевода или освобождения судей от должности Президенту Республики дает советы специальный предусмотренный законом орган судей."
+    },
+    {
+      "id": "auth_034",
+      "category": "authorities",
+      "article": "134 str.",
+      "termLt": "Valstybės kontrolės įstaigos",
+      "translation": "учреждения Государственного контроля",
+      "contextLt": "Valstybės kontrolės įstaigų organizavimą ir veiklos tvarką nustato įstatymas.",
+      "contextRu": "Организацию и порядок деятельности учреждений Государственного контроля устанавливает закон."
+    },
+    {
+      "id": "num_039",
+      "category": "numbers_and_terms",
+      "article": "59 str.",
+      "termLt": "ketveriems metams",
+      "translation": "на 4 года (срок полномочий членов Сейма)",
+      "contextLt": "Seimo narių įgaliojimų laikas pradedamas skaičiuoti nuo tos dienos, kada naujai išrinktas Seimas susirenka į pirmąjį posėdį.",
+      "contextRu": "Срок полномочий членов Сейма начинает исчисляться со дня, когда вновь избранный Сейм собирается на первое заседание."
+    },
+    {
+      "id": "num_040",
+      "category": "numbers_and_terms",
+      "article": "142 str.",
+      "termLt": "per 24 valandas",
+      "translation": "в течение 24 часов (созыв внеочередного заседания Сейма при военном положении)",
+      "contextLt": "Priimtą sprendimą dėl karo padėties įvedimo, mobilizacijos ... Respublikos Prezidentas teikia artimiausiam Seimo posėdžiui, o kai tarp sesijų nėra posėdžių, šaukia neeilinį Seimo posėdį. Jeigu Seimas nepatvirtina Respublikos Prezidento sprendimo, jis netenka galios.",
+      "contextRu": "Принятое решение о введении военного положения, мобилизации ... Президент Республики представляет ближайшему заседанию Сейма, а когда между сессиями нет заседаний, созывает внеочередное заседание Сейма. Если Сейм не утверждает решение Президента Республики, оно утрачивает силу."
+    }
+  ]
+}

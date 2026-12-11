@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "article": "1",
+    "question_lt": "Kas yra Lietuvos valstybė?",
+    "options": [
+      "Nepriklausoma demokratinė respublika.",
+      "Federacinė parlamentinė respublika.",
+      "Konstitucinė monarchija."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Что такое Литовское государство?"
+  },
+  {
+    "id": 2,
+    "article": "2",
+    "question_lt": "Kam priklauso suverenitetas?",
+    "options": [
+      "Seimui.",
+      "Tautai.",
+      "Respublikos Prezidentui."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Кому принадлежит суверенитет?"
+  },
+  {
+    "id": 3,
+    "article": "5",
+    "question_lt": "Kas vykdo valstybės valdžią Lietuvoje?",
+    "options": [
+      "Tik Seimas ir Vyriausybė.",
+      "Respublikos Prezidentas ir savivaldybės.",
+      "Seimas, Respublikos Prezidentas ir Vyriausybė, Teismas."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Кто осуществляет государственную власть в Литве?"
+  },
+  {
+    "id": 4,
+    "article": "9",
+    "question_lt": "Kiek piliečių gali pareikalauti paskelbti referendumą?",
+    "options": [
+      "Ne mažiau kaip 50 tūkstančių piliečių, turinčių rinkimų teisę.",
+      "Ne mažiau kaip 300 tūkstančių piliečių, turinčių rinkimų teisę.",
+      "Ne mažiau kaip 100 tūkstančių piliečių, turinčių rinkimų teisę."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Сколько граждан могут потребовать объявления референдума?"
+  },
+  {
+    "id": 5,
+    "article": "14",
+    "question_lt": "Kokia kalba yra valstybinė kalba?",
+    "options": [
+      "Lietuvių kalba.",
+      "Lietuvių ir anglų kalbos.",
+      "Lietuvių ir lenkų kalbos."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Какой язык является государственным?"
+  },
+  {
+    "id": 6,
+    "article": "15",
+    "question_lt": "Kokios yra valstybės vėliavos spalvos?",
+    "options": [
+      "Balta, žalia, raudona.",
+      "Geltona, žalia, raudona.",
+      "Geltona, mėlyna, raudona."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Каковы цвета государственного флага?"
+  },
+  {
+    "id": 7,
+    "article": "15",
+    "question_lt": "Koks yra valstybės herbas?",
+    "options": [
+      "Baltas Vytis mėlyname lauke.",
+      "Auksinis Vytis raudoname lauke.",
+      "Baltas Vytis raudoname lauke."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Каков государственный герб?"
+  },
+  {
+    "id": 8,
+    "article": "16",
+    "question_lt": "Koks yra valstybės himnas?",
+    "options": [
+      "Maironio „Lietuva brangi“.",
+      "Vinco Kudirkos „Tautiška giesmė“.",
+      "Juozo Naujalio „Kur bėga Šešupė“."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Каков государственный гимн?"
+  },
+  {
+    "id": 9,
+    "article": "17",
+    "question_lt": "Koks miestas yra Lietuvos Respublikos sostinė?",
+    "options": [
+      "Kaunas.",
+      "Vilnius.",
+      "Trakai."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Какой город является столицей ЛР?"
+  },
+  {
+    "id": 10,
+    "article": "18",
+    "question_lt": "Ar žmogaus teisės ir laisvės yra prigimtinės?",
+    "options": [
+      "Taip, žmogaus teisės ir laisvės yra prigimtinės.",
+      "Ne, jas suteikia valstybė įstatymais.",
+      "Tik Lietuvos Respublikos piliečiams."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Являются ли права и свободы человека врожденными?"
+  },
+  {
+    "id": 11,
+    "article": "20",
+    "question_lt": "Per kiek laiko sulaikytas asmuo turi būti pristatytas į teismą?",
+    "options": [
+      "Ne vėliau kaip per 24 valandas.",
+      "Ne vėliau kaip per 48 valandas.",
+      "Ne vėliau kaip per 72 valandas."
+    ],
+    "correct_index": 1,
+    "translation_ru": "В течение какого времени задержанное лицо должно быть доставлено в суд?"
+  },
+  {
+    "id": 12,
+    "article": "31",
+    "question_lt": "Ar žmogus laikomas nekaltu, kol jo kaltumas neįrodytas?",
+    "options": [
+      "Ne, sulaikytas asmuo privalo pats įrodyti savo nekaltumą.",
+      "Taip, iki pirmosios prokuroro apklausos.",
+      "Taip, asmuo laikomas nekaltu, kol jo kaltumas neįrodytas įstatymo nustatyta tvarka ir pripažintas įsiteisėjusiu teismo nuosprendžiu."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Считается ли человек невиновным, пока его вина не доказана?"
+  },
+  {
+    "id": 13,
+    "article": "34",
+    "question_lt": "Nuo kokio amžiaus piliečiai turi aktyviąją rinkimų teisę (gali balsuoti)?",
+    "options": [
+      "Nuo 16 metų.",
+      "Nuo 18 metų.",
+      "Nuo 21 metų."
+    ],
+    "correct_index": 1,
+    "translation_ru": "С какого возраста граждане имеют право голосовать?"
+  },
+  {
+    "id": 14,
+    "article": "38",
+    "question_lt": "Kas saugo ir globoja šeimą, motinystę, tėvystę ir vaikystę?",
+    "options": [
+      "Tik savivaldybės.",
+      "Bažnyčia.",
+      "Valstybė."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Кто охраняет и опекает семью, материнство, отцовство и детство?"
+  },
+  {
+    "id": 15,
+    "article": "41",
+    "question_lt": "Iki kokio amžiaus mokslas yra privalomas?",
+    "options": [
+      "Asmenims iki 14 metų.",
+      "Asmenims iki 16 metų.",
+      "Asmenims iki 18 metų."
+    ],
+    "correct_index": 1,
+    "translation_ru": "До какого возраста обучение является обязательным?"
+  },
+  {
+    "id": 16,
+    "article": "41",
+    "question_lt": "Ar valstybinėse ir savivaldybių bendrojo lavinimo mokyklose mokslas yra mokamas?",
+    "options": [
+      "Nemokamas.",
+      "Mokamas tik vyresnėse klasėse.",
+      "Mokamas dalinai."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Платное ли обучение в государственных и муниципальных общеобразовательных школах?"
+  },
+  {
+    "id": 17,
+    "article": "43",
+    "question_lt": "Ar Lietuvoje yra valstybinė religija?",
+    "options": [
+      "Taip, Romos katalikų tikėjimas.",
+      "Lietuvoje nėra valstybinės religijos.",
+      "Taip, visos tradicinės religijos yra valstybinės."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Есть ли в Литве государственная религия?"
+  },
+  {
+    "id": 18,
+    "article": "44",
+    "question_lt": "Ar cenzūra Lietuvoje yra leidžiama?",
+    "options": [
+      "Leidžiama visais atvejais.",
+      "Leidžiama Vyriausybės nutarimu.",
+      "Masinės informacijos cenzūra draudžiama."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Разрешена ли цензура в Литве?"
+  },
+  {
+    "id": 19,
+    "article": "51",
+    "question_lt": "Ar dirbantieji turi teisę streikuoti?",
+    "options": [
+      "Taip, gindami savo ekonominius ir socialinius interesus.",
+      "Ne, streikai Lietuvoje draudžiami.",
+      "Tik gavus Respublikos Prezidento leidimą."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Имеют ли работающие право на забастовку?"
+  },
+  {
+    "id": 20,
+    "article": "55",
+    "question_lt": "Kiek narių sudaro Seimą?",
+    "options": [
+      "100 Tautos atstovų.",
+      "141 Tautos atstovas.",
+      "150 Tautos atstovų."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Сколько членов составляет Сейм?"
+  },
+  {
+    "id": 21,
+    "article": "55",
+    "question_lt": "Kelieriems metams renkamas Seimas?",
+    "options": [
+      "Trejiems metams.",
+      "Ketveriems metams.",
+      "Penkeriems metams."
+    ],
+    "correct_index": 1,
+    "translation_ru": "На сколько лет избирается Сейм?"
+  },
+  {
+    "id": 22,
+    "article": "56",
+    "question_lt": "Kas gali būti renkamas Seimo nariu (amžiaus cenzas)?",
+    "options": [
+      "Lietuvos Respublikos pilietis, rinkimų dieną ne jaunesnis kaip 18 metų.",
+      "Lietuvos Respublikos pilietis, kuris nesusijęs priesaika ar pasižadėjimu užsienio valstybei ir rinkimų dieną yra ne jaunesnis kaip 21 metų bei nuolat gyvena Lietuvoje.",
+      "Kiekvienas nuolatinis Lietuvos gyventojas, sulaukęs 25 metų."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Кто может быть избран членом Сейма — возрастной ценз?"
+  },
+  {
+    "id": 23,
+    "article": "57",
+    "question_lt": "Kada vyksta eiliniai Seimo rinkimai?",
+    "options": [
+      "Spalio mėnesio antrąjį sekmadienį.",
+      "Gegužės mėnesio pirmąjį sekmadienį.",
+      "Rugsėjo mėnesio paskutinįjį sekmadienį."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Когда проходят очередные выборы в Сейм?"
+  },
+  {
+    "id": 24,
+    "article": "64",
+    "question_lt": "Kiek kartų per metus Seimas renkasi į eilines sesijas?",
+    "options": [
+      "Vieną kartą per metus.",
+      "Du kartus: pavasario (nuo kovo 10 d. iki birželio 30 d.) ir rudens (nuo rugsėjo 10 d. iki gruodžio 23 d.).",
+      "Tris kartus: žiemos, pavasario ir rudens sesijas."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Сколько раз в год Сейм собирается на очередные сессии?"
+  },
+  {
+    "id": 25,
+    "article": "68",
+    "question_lt": "Kiek piliečių turi teisę įstatymų leidybos iniciatyvai?",
+    "options": [
+      "10 tūkstančių piliečių, turinčių rinkimų teisę.",
+      "300 tūkstančių piliečių, turinčių rinkimų teisę.",
+      "50 tūkstančių piliečių, turinčių rinkimų teisę."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Сколько граждан имеют право законодательной инициативы?"
+  },
+  {
+    "id": 26,
+    "article": "69",
+    "question_lt": "Kiek Seimo narių turi dalyvauti posėdyje, kad įstatymas būtų laikomas priimtu?",
+    "options": [
+      "Mažiausiai 100 Seimo narių.",
+      "Daugiau kaip pusė visų Seimo narių (daugiau nei 71).",
+      "Ne mažiau kaip 1/3 visų Seimo narių."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Сколько членов Сейма должны участвовать в заседании, чтобы закон считался принятым?"
+  },
+  {
+    "id": 27,
+    "article": "70",
+    "question_lt": "Kas pasirašo ir oficialiai skelbia Seimo priimtus įstatymus?",
+    "options": [
+      "Seimo Pirmininkas.",
+      "Ministras Pirmininkas.",
+      "Respublikos Prezidentas."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Кто подписывает и официально обнародует принятые Сеймом законы?"
+  },
+  {
+    "id": 28,
+    "article": "78",
+    "question_lt": "Kelieriems metams renkamas Respublikos Prezidentas?",
+    "options": [
+      "Ketveriems metams.",
+      "Penkeriems metams.",
+      "Šešeriems metams."
+    ],
+    "correct_index": 1,
+    "translation_ru": "На сколько лет избирается Президент Республики?"
+  },
+  {
+    "id": 29,
+    "article": "78",
+    "question_lt": "Kiek kartų iš eilės tas pats asmuo gali būti renkamas Respublikos Prezidentu?",
+    "options": [
+      "Tik vieną kartą.",
+      "Ne daugiau kaip du kartus iš eilės.",
+      "Kadencijų skaičius neribojamas."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Сколько раз подряд одно и то же лицо может избираться Президентом?"
+  },
+  {
+    "id": 30,
+    "article": "78",
+    "question_lt": "Nuo kokio amžiaus galima kandidatuoti į Respublikos Prezidentus?",
+    "options": [
+      "Ne jaunesnis kaip 35 metų iki rinkimų dienos.",
+      "Ne jaunesnis kaip 45 metų iki rinkimų dienos.",
+      "Ne jaunesnis kaip 40 metų iki rinkimų dienos ir ne mažiau kaip trejus pastaruosius metus gyvenęs Lietuvoje."
+    ],
+    "correct_index": 2,
+    "translation_ru": "С какого возраста можно баллотироваться в Президенты?"
+  },
+  {
+    "id": 31,
+    "article": "82",
+    "question_lt": "Kam prisiekia išrinktas Respublikos Prezidentas?",
+    "options": [
+      "Tautai.",
+      "Seimui.",
+      "Konstituciniam Teismui."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Кому приносит присягу избранный Президент?"
+  },
+  {
+    "id": 32,
+    "article": "91",
+    "question_lt": "Kas sudaro Lietuvos Respublikos Vyriausybę?",
+    "options": [
+      "Respublikos Prezidentas ir Ministras Pirmininkas.",
+      "Ministras Pirmininkas ir ministrai.",
+      "Seimo Pirmininkas, Ministras Pirmininkas ir ministrai."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Кто составляет Правительство ЛР?"
+  },
+  {
+    "id": 33,
+    "article": "92",
+    "question_lt": "Kas skiria ir atleidžia Ministrą Pirmininką?",
+    "options": [
+      "Seimas slaptu balsavimu.",
+      "Respublikos Prezidentas Seimo pritarimu.",
+      "Konstitucinis Teismas."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Кто назначает и освобождает Премьер-министра?"
+  },
+  {
+    "id": 34,
+    "article": "92",
+    "question_lt": "Kas skiria ir atleidžia ministrus?",
+    "options": [
+      "Seimas Ministro Pirmininko teikimu.",
+      "Ministras Pirmininkas savo dekretu.",
+      "Respublikos Prezidentas Ministro Pirmininko teikimu."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Кто назначает и освобождает министров?"
+  },
+  {
+    "id": 35,
+    "article": "92",
+    "question_lt": "Kam Vyriausybė grąžina savo įgaliojimus po Seimo rinkimų?",
+    "options": [
+      "Respublikos Prezidentui.",
+      "Naujai išrinktam Seimui.",
+      "Konstituciniam Teismui."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Кому Правительство слагает свои полномочия после выборов в Сейм?"
+  },
+  {
+    "id": 36,
+    "article": "103",
+    "question_lt": "Iš kelių teisėjų sudarytas Konstitucinis Teismas?",
+    "options": [
+      "Iš 7 teisėjų.",
+      "Iš 9 teisėjų.",
+      "Iš 12 teisėjų."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Из скольких судей состоит Конституционный Суд?"
+  },
+  {
+    "id": 37,
+    "article": "103",
+    "question_lt": "Kelieriems metams skiriami Konstitucinio Teismo teisėjai?",
+    "options": [
+      "Penkeriems metams dviem kadencijoms.",
+      "Šešeriems metams be kadencijų apribojimo.",
+      "Devyneriems metams ir tik vienai kadencijai."
+    ],
+    "correct_index": 2,
+    "translation_ru": "На сколько лет назначаются судьи Конституционного Суда?"
+  },
+  {
+    "id": 38,
+    "article": "109",
+    "question_lt": "Kas Lietuvoje vykdo teisingumą?",
+    "options": [
+      "Tik teismai.",
+      "Teismai ir prokuratūra.",
+      "Teismai ir Teisingumo ministerija."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Кто в Литве осуществляет правосудие?"
+  },
+  {
+    "id": 39,
+    "article": "112",
+    "question_lt": "Kas skiria Lietuvos Aukščiausiojo Teismo teisėjus?",
+    "options": [
+      "Respublikos Prezidentas Vyriausybės teikimu.",
+      "Seimas Respublikos Prezidento teikimu.",
+      "Teisingumo ministras."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Кто назначает судей Верховного Суда Литвы?"
+  },
+  {
+    "id": 40,
+    "article": "117",
+    "question_lt": "Kokia kalba vyksta teismo procesas Lietuvoje?",
+    "options": [
+      "Valstybine kalba (lietuvių).",
+      "Bet kuria Europos Sąjungos kalba.",
+      "Kaltinamojo pasirinkta kalba."
+    ],
+    "correct_index": 0,
+    "translation_ru": "На каком языке ведется судебный процесс в Литве?"
+  },
+  {
+    "id": 41,
+    "article": "119",
+    "question_lt": "Kelieriems metams renkamos savivaldybių tarybos?",
+    "options": [
+      "Trejiems metams.",
+      "Ketveriems metams.",
+      "Penkeriems metams."
+    ],
+    "correct_index": 1,
+    "translation_ru": "На сколько лет избираются советы самоуправлений?"
+  },
+  {
+    "id": 42,
+    "article": "131",
+    "question_lt": "Kas tvirtina valstybės biudžetą?",
+    "options": [
+      "Vyriausybė nutarimu.",
+      "Respublikos Prezidentas dekretu.",
+      "Seimas įstatymu."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Кто утверждает государственный бюджет?"
+  },
+  {
+    "id": 43,
+    "article": "133",
+    "question_lt": "Kelieriems metams skiriamas Valstybės kontrolierius?",
+    "options": [
+      "Ketveriems metams.",
+      "Penkeriems metams.",
+      "Septyneriems metams."
+    ],
+    "correct_index": 1,
+    "translation_ru": "На сколько лет назначается Государственный контролер?"
+  },
+  {
+    "id": 44,
+    "article": "139",
+    "question_lt": "Kiek metų piliečiams yra privaloma karo arba alternatyvioji krašto apsaugos tarnyba?",
+    "options": [
+      "Lietuvos Respublikos piliečiams įstatymo nustatyta tvarka.",
+      "Visiems nuolatiniams gyventojams nuo 18 iki 60 metų.",
+      "Privalomos tarnybos Konstitucija nenumato."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Для каких граждан обязательна военная или альтернативная служба?"
+  },
+  {
+    "id": 45,
+    "article": "140",
+    "question_lt": "Kas yra vyriausiasis valstybės ginkluotųjų pajėgų vadas?",
+    "options": [
+      "Krašto apsaugos ministras.",
+      "Respublikos Prezidentas.",
+      "Ministras Pirmininkas."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Кто является верховным главнокомандующим вооруженными силами?"
+  },
+  {
+    "id": 46,
+    "article": "142",
+    "question_lt": "Kas įveda karo padėtį ar skelbia mobilizaciją?",
+    "options": [
+      "Vyriausybė.",
+      "Konstitucinis Teismas.",
+      "Seimas."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Кто вводит военное положение или объявляет мобилизацию?"
+  },
+  {
+    "id": 47,
+    "article": "148",
+    "question_lt": "Kokios Konstitucijos nuostatos gali būti keičiamos TIK referendumu?",
+    "options": [
+      "1-ojo straipsnio nuostata „Lietuvos valstybė yra nepriklausoma demokratinė respublika“ bei I skirsnio „Lietuvos valstybė“ ir XIV skirsnio „Konstitucijos keitimas“ nuostatos.",
+      "Visos Konstitucijos nuostatos be išimties.",
+      "Tik skirsnis apie Respublikos Prezidentą."
+    ],
+    "correct_index": 0,
+    "translation_ru": "Какие положения Конституции могут быть изменены ТОЛЬКО референдумом?"
+  },
+  {
+    "id": 48,
+    "article": "148",
+    "question_lt": "Kokia balsų dauguma Seime priimamos kitos Konstitucijos pataisos?",
+    "options": [
+      "Paprasta posėdyje dalyvaujančių Seimo narių dauguma.",
+      "Ne mažiau kaip 2/3 visų Seimo narių, balsuojant du kartus su ne mažesne kaip 3 mėnesių pertrauka.",
+      "Ne mažiau kaip 3/5 visų Seimo narių vienu balsavimu."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Каким большинством голосов в Сейме принимаются остальные поправки к Конституции?"
+  },
+  {
+    "id": 49,
+    "article": "151",
+    "question_lt": "Kada įsigaliojo Lietuvos Respublikos Konstitucija?",
+    "options": [
+      "1990 m. kovo 11 d.",
+      "1992 m. spalio 25 d.",
+      "1992 m. lapkričio 2 d."
+    ],
+    "correct_index": 2,
+    "translation_ru": "Когда вступила в силу Конституция ЛР?"
+  },
+  {
+    "id": 50,
+    "article": "Baigiamosios nuostatos",
+    "question_lt": "Kada priimta dabartinė Lietuvos Respublikos Konstitucija?",
+    "options": [
+      "1991 m. sausio 13 d.",
+      "1992 m. spalio 25 d. referendume.",
+      "1992 m. lapkričio 2 d. Seimo posėdyje."
+    ],
+    "correct_index": 1,
+    "translation_ru": "Когда принята действующая Конституция ЛР?"
+  }
+]

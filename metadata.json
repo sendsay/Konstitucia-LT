@@ -1,0 +1,6 @@
+{
+  "name": "Konstitucija LT",
+  "description": "Офлайн-тренажер для подготовки к государственному экзамену по основам Конституции Литовской Республики: 30 экзаменационных вопросов, 40 терминов, работа над ошибками и статистика.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
